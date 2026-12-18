@@ -6,15 +6,15 @@ require (
 	github.com/creack/pty v1.1.24 // test-only: imported by test/e2e under the e2e build tag
 	github.com/quasilyte/go-ruleguard/dsl v0.3.23
 	golang.org/x/crypto v0.57.0
-	golang.org/x/sys v0.48.0
+	golang.org/x/sys v0.51.0
 	golang.org/x/term v0.46.0
 	google.golang.org/protobuf v1.36.12
 )
 
 require (
-	golang.org/x/mod v0.41.0 // indirect
-	golang.org/x/sync v0.23.0 // indirect
-	golang.org/x/tools v0.50.0 // indirect
+	golang.org/x/mod v0.44.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/tools v0.54.0 // indirect
 )
 
 tool (
